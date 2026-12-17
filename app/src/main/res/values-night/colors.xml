@@ -1,0 +1,9 @@
+<resources>
+    <color name="primary">#4F46E5</color>
+    <color name="accent">#A5B4FC</color>
+    <color name="bg">#0F0F17</color>
+    <color name="card">#1C1C29</color>
+    <color name="soft">#2B2A45</color>
+    <color name="text">#F1F1F8</color>
+    <color name="hint">#8F8EA8</color>
+</resources>

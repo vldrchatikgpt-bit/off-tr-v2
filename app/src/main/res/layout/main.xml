@@ -1,0 +1,44 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Переводчик" android:textSize="30sp" android:textStyle="bold" android:textColor="@color/text"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Работает без интернета" android:textColor="@color/hint"/>
+
+        <LinearLayout style="@style/Card" android:orientation="horizontal" android:gravity="center_vertical" android:padding="8dp">
+            <Spinner android:id="@+id/from" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"/>
+            <Button android:id="@+id/swap" android:layout_width="48dp" android:layout_height="48dp" android:text="⇄"
+                android:textSize="20sp" android:textColor="@color/accent" android:background="@drawable/btn_soft"/>
+            <Spinner android:id="@+id/to" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"/>
+        </LinearLayout>
+
+        <LinearLayout style="@style/Card">
+            <EditText android:id="@+id/input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Введите текст" android:background="@null" android:textColor="@color/text" android:textColorHint="@color/hint" android:minLines="3" android:gravity="top" android:textSize="20sp" android:inputType="textMultiLine|textCapSentences"/>
+        </LinearLayout>
+        <Button android:id="@+id/translate" style="@style/Btn" android:text="Перевести" android:background="@drawable/btn_main" android:textColor="#FFFFFF"/>
+
+        <LinearLayout style="@style/Card">
+            <TextView android:id="@+id/output" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="64dp" android:textSize="22sp" android:textIsSelectable="true"
+                android:hint="Здесь появится перевод" android:textColor="@color/accent" android:textColorHint="@color/hint"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/copy" style="@style/Btn" android:text="Копировать" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/save" style="@style/Btn" android:text="Сохранить" android:layout_width="0dp" android:layout_weight="1"/>
+        </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/download" style="@style/Btn" android:text="Скачать языки" android:layout_width="0dp" android:layout_weight="1" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/load" style="@style/Btn" android:text="Загрузить файл" android:layout_width="0dp" android:layout_weight="1"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:text="Мои фразы" android:textSize="20sp" android:textStyle="bold" android:textColor="@color/text"/>
+        <LinearLayout style="@style/Card" android:paddingTop="4dp" android:paddingBottom="4dp">
+            <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Поиск" android:background="@null" android:textColor="@color/text" android:textColorHint="@color/hint" android:inputType="text" android:minHeight="48dp"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+    </LinearLayout>
+</ScrollView>
